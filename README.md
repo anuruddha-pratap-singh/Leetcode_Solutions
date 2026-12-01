@@ -147,6 +147,7 @@ A collection of my accepted LeetCode solutions in Java, automatically synced to 
 | [0073-set-matrix-zeroes](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0146-lru-cache) |
 | [0229-majority-element-ii](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0268-missing-number) |
@@ -245,6 +246,7 @@ A collection of my accepted LeetCode solutions in Java, automatically synced to 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0155-min-stack) |
 | [0295-find-median-from-data-stream](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0303-range-sum-query-immutable](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0303-range-sum-query-immutable) |
@@ -439,6 +441,7 @@ A collection of my accepted LeetCode solutions in Java, automatically synced to 
 | [0021-merge-two-sorted-lists](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0146-lru-cache](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0237-delete-node-in-a-linked-list) |
@@ -446,4 +449,8 @@ A collection of my accepted LeetCode solutions in Java, automatically synced to 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0148-sort-list) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/thecodexbit-svg/Leetcode_Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
