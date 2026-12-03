@@ -2,17 +2,16 @@ class Node{
     int key;
     int val;
 
-    Node prev;
     Node next;
+    Node pre;
 
     Node(int key , int val){
         this.key = key;
         this.val = val;
     }
 }
-
 class LRUCache {
-    HashMap<Integer,Node> hm; // key , node
+    HashMap<Integer,Node> hm;
     Node H;
     Node T;
     int cap;
@@ -24,7 +23,7 @@ class LRUCache {
         cap = capacity;
 
         H.next = T;
-        T.prev = H;
+        T.pre = H;
     }
     
     public int get(int key) {
@@ -32,12 +31,11 @@ class LRUCache {
             return -1;
         }
         Node node = hm.get(key);
-        int ans = node.val;
 
         delete(node);
         add(node);
 
-        return ans;
+        return node.val;
     }
     
     public void put(int key, int value) {
@@ -48,9 +46,9 @@ class LRUCache {
                 hm.remove(lru.key);
                 delete(lru);
             }
-            Node node = new Node(key , value);
-            hm.put(key , node);
-            add(node);
+            Node newNode = new Node(key,value);
+            hm.put(key , newNode);
+            add(newNode);
         }else{
             delete(rem);
             rem.val = value;
@@ -58,26 +56,26 @@ class LRUCache {
         }
     }
 
-    public void add(Node node) { // add at MRU position
-        Node last = T.prev;
+    public void add(Node node) {
+        Node last = T.pre;
 
         last.next = node;
-        node.prev = last;
+        node.pre = last;
 
         node.next = T;
-        T.prev = node;
+        T.pre = node;
     }
 
     public void delete(Node node) {
-        Node before = node.prev;
         Node after = node.next;
+        Node before = node.pre;
 
         before.next = after;
-        after.prev = before;
+        after.pre = before;
+        
 
         node.next = null;
-        node.prev = null;
-
+        node.pre = null;
     }
 }
 
